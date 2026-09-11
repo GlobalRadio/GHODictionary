@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "GHODictionary",
     platforms: [
-        .iOS(.v18), .tvOS(.v10), .macOS(.v10_10)
+        .iOS("18.0"), .tvOS("18.0")
     ],
     products: [
         .library(
